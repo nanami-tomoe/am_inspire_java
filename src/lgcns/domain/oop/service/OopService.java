@@ -31,6 +31,8 @@ public class OopService {
         setAry(per) ; 
     }
 
+    
+
     public void setAry(PersonDTO per) {
         perAry[idx++] = per ;  
     }
